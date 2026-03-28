@@ -1,4 +1,4 @@
-const BASE = 'https://localhost:7266'
+const BASE = 'https://apiaccounts-production.up.railway.app'
 
 export interface Account {
   id: number

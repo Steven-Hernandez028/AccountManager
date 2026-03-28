@@ -6,7 +6,10 @@
       "Bash(pnpm install:*)",
       "Bash(CI=true pnpm install)",
       "Bash(pnpm build:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(gh repo:*)",
+      "Bash(git branch:*)",
+      "Bash(git remote:*)"
     ],
     "additionalDirectories": [
       "C:\\Users\\Steven\\Documents\\GitHub\\APIAccounts"
